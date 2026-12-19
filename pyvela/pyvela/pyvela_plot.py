@@ -68,6 +68,7 @@ def plot(
     range_quantile: float = 0.999,
     plot_prefit: bool = False,
     smooth=0.3,
+    bins=32,
 ):
     """Plot `pyvela` output and optionally save it to a file. The output includes a corner plot of the
     posterior samples and the post-fit whitened residuals."""
@@ -111,17 +112,16 @@ def plot(
 
     fig = corner.corner(
         samples[:, param_plot_mask],
-        bins=32,
+        bins=bins,
         labels=plot_labels,
         label_kwargs={"fontsize": labelsize},
         labelpad=labelpad,
         max_n_ticks=3,
         plot_datapoints=False,
-        # hist_kwargs={"density": True},
+        hist_kwargs={"density": True},
         range=[range_quantile] * len(param_plot_mask),
         truths=true_values,
         smooth=smooth,
-        smooth1d=smooth,
     )
 
     for ax in fig.get_axes():
