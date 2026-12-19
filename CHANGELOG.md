@@ -6,6 +6,7 @@
 - New `calc_lnpost_vectorized()` method to reduce memory allocation in batched posterior computation for WoodburyKernel.
 - Pre-allocate the memory needed for matrix operations in `WoodburyKernel.workspace`.
 - `labelsize` option in `pyvela_plot`
+- `smooth` option in `pyvela_plot`
 ## Changed
 - Optionally provide TZRTOA as an argument in `SPNTA.from_pint()`.
 - Run `fit_data_for_cheat_priors()` only if necessary.
