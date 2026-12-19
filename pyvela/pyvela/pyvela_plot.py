@@ -117,7 +117,7 @@ def plot(
         labelpad=labelpad,
         max_n_ticks=3,
         plot_datapoints=False,
-        hist_kwargs={"density": True},
+        # hist_kwargs={"density": True},
         range=[range_quantile] * len(param_plot_mask),
         truths=true_values,
         smooth=smooth,
