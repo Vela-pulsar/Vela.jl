@@ -41,6 +41,12 @@ def parse_args(argv):
         type=float,
         help="Quantile range for plotting histograms",
     )
+    parser.add_argument(
+        "--smooth",
+        default=0.3,
+        type=float,
+        help="Gaussian filter standard deviation for smoothing the corner plot.",
+    )
 
     return parser.parse_args(argv)
 
@@ -58,4 +64,5 @@ def main(argv=None):
         plot_priors=args.priors,
         labelpad=args.labelpad,
         range_quantile=args.range_quantile,
+        smooth=args.smooth,
     )
