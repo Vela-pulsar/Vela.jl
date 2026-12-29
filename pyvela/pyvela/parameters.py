@@ -54,6 +54,9 @@ def get_scale_factor(param: Parameter) -> float:
             "TNCHROMAMP",
             "TNCHROMGAM",
             "TNCHROMIDX",
+            "DMNOISE_FREF",
+            "CHROMNOISE_FREF",
+            "CM_FREF",
         ]
         or (
             hasattr(param, "prefix")
