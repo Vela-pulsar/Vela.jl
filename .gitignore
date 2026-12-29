@@ -200,3 +200,4 @@ __*.h5
 __*.pdf
 logZ.txt
 *.feather
+*.pkl
